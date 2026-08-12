@@ -79,8 +79,8 @@ Create or verify `client/.env`:
 
 ```env
 VITE_API_URL=http://localhost:5000/api
-VITE_SUPABASE_URL=https://daeyvqdmmatklkfmvjho.supabase.co
-VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRhZXl2cWRtbWF0a2xrZm12amhvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY0NjQ2NDgsImV4cCI6MjEwMjA0MDY0OH0.Fo2m1uazfh0NnfLdNWZ26HMqf9DOuq4mgZX_1LsR8x4
+VITE_SUPABASE_URL=YOUR_SUPABASE_URL
+VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
 ```
 
 ### 2. Backend Environment File (`server/.env`)
@@ -91,12 +91,12 @@ PORT=5000
 NODE_ENV=development
 
 # Optional: Add YouTube Data API v3 key for live global YouTube search
-YOUTUBE_API_KEY=your_youtube_api_key_here
+YOUTUBE_API_KEY=YOUR_YOUTUBE_API_KEY
 
 # Supabase Configurations
-SUPABASE_URL=https://daeyvqdmmatklkfmvjho.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRhZXl2cWRtbWF0a2xrZm12amhvIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4NjQ2NDY0OCwiZXhwIjoyMTAyMDQwNjQ4fQ.9y1yO3p4bJp5kM2X8Y5z8Q
-SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRhZXl2cWRtbWF0a2xrZm12amhvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY0NjQ2NDgsImV4cCI6MjEwMjA0MDY0OH0.Fo2m1uazfh0NnfLdNWZ26HMqf9DOuq4mgZX_1LsR8x4
+SUPABASE_URL=YOUR_SUPABASE_URL
+SUPABASE_SERVICE_ROLE_KEY=YOUR_SUPABASE_SERVICE_ROLE_KEY
+SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY
 ```
 
 > 💡 **Note**: If `YOUTUBE_API_KEY` is not provided, the application automatically uses the built-in curated mood fallback engine, so songs will load seamlessly without errors!
